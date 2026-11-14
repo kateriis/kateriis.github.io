@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Катерина Качур — веб-дизайнерка | Сайти у Webflow та Readymag</title>
-<meta name="description" content="Катерина Качур — веб-дизайнерка. Дизайн у Figma і розробка сайтів у Webflow, Readymag або Claude Code: лендинги, багатосторінкові сайти й редизайн.">
+<title>Катерина Качур — веб-дизайнерка | Розробка сайтів і лендингів</title>
+<meta name="description" content="Катерина Качур — веб-дизайнерка з України. Дизайн у Figma й розробка сайтів під ключ: лендинги, багатосторінкові сайти, інтернет-магазини й редизайн.">
 <link rel="canonical" href="https://kateriis.github.io/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="Катерина Качур">
@@ -25,7 +25,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#eaeaea">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://kateriis.github.io/#website", "url": "https://kateriis.github.io/", "name": "Катерина Качур", "inLanguage": "uk"}, {"@type": "Person", "@id": "https://kateriis.github.io/#person", "name": "Катерина Качур", "alternateName": "Kateryna Kachur", "jobTitle": "Веб-дизайнерка", "url": "https://kateriis.github.io/", "image": "https://kateriis.github.io/assets/about.jpg", "sameAs": ["https://instagram.com/kateriis", "https://t.me/kateriis"], "knowsAbout": ["Веб-дизайн", "UX-структура", "Копірайтинг", "Figma", "Webflow", "Readymag", "Claude Code"]}, {"@type": "ProfessionalService", "@id": "https://kateriis.github.io/#service", "name": "Катерина Качур — дизайн і розробка сайтів", "url": "https://kateriis.github.io/", "image": "https://kateriis.github.io/og.jpg", "founder": {"@id": "https://kateriis.github.io/#person"}, "priceRange": "$250–$600+", "areaServed": ["Україна", "Європа"], "makesOffer": [{"@type": "Offer", "name": "Лендинг", "priceSpecification": {"@type": "PriceSpecification", "minPrice": 300, "priceCurrency": "USD"}}, {"@type": "Offer", "name": "Багатосторінковий сайт", "priceSpecification": {"@type": "PriceSpecification", "minPrice": 600, "priceCurrency": "USD"}}, {"@type": "Offer", "name": "Редизайн сайту", "priceSpecification": {"@type": "PriceSpecification", "minPrice": 250, "priceCurrency": "USD"}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://kateriis.github.io/#website", "url": "https://kateriis.github.io/", "name": "Катерина Качур", "inLanguage": "uk"}, {"@type": "Person", "@id": "https://kateriis.github.io/#person", "name": "Катерина Качур", "alternateName": "Kateryna Kachur", "jobTitle": "Веб-дизайнерка", "url": "https://kateriis.github.io/", "image": "https://kateriis.github.io/assets/about.jpg", "sameAs": ["https://instagram.com/kateriis", "https://t.me/kateriis"], "knowsAbout": ["Веб-дизайн", "UX-структура", "Копірайтинг", "Figma", "Інтернет-магазини", "Лендинги"]}, {"@type": "ProfessionalService", "@id": "https://kateriis.github.io/#service", "name": "Катерина Качур — дизайн і розробка сайтів", "url": "https://kateriis.github.io/", "image": "https://kateriis.github.io/og.jpg", "founder": {"@id": "https://kateriis.github.io/#person"}, "priceRange": "$200–$800+", "areaServed": ["Україна", "Європа"], "makesOffer": [{"@type": "Offer", "name": "Лендинг", "priceSpecification": {"@type": "PriceSpecification", "minPrice": 300, "priceCurrency": "USD"}}, {"@type": "Offer", "name": "Багатосторінковий сайт", "priceSpecification": {"@type": "PriceSpecification", "minPrice": 600, "priceCurrency": "USD"}}, {"@type": "Offer", "name": "Інтернет-магазин", "priceSpecification": {"@type": "PriceSpecification", "minPrice": 800, "priceCurrency": "USD"}}, {"@type": "Offer", "name": "Редизайн сайту", "priceSpecification": {"@type": "PriceSpecification", "minPrice": 250, "priceCurrency": "USD"}}, {"@type": "Offer", "name": "Дизайн макету в Figma", "priceSpecification": {"@type": "PriceSpecification", "minPrice": 200, "priceCurrency": "USD"}}]}]}</script>
 <style>
 @font-face {
   font-family: 'Inter';
@@ -313,6 +313,11 @@ html { scroll-padding-top: 1.75rem; }
 }
 .fact strong { font: 700 26px/1 var(--display); letter-spacing: -.05em; text-transform: uppercase; white-space: nowrap; }
 .fact span { color: var(--ink-50); font-size: 15px; }
+/* index of directions, like a magazine contents list */
+.index { gap: 0; border-top: 1px solid var(--line); }
+.index li { display: grid; grid-template-columns: 3.25rem 1fr; align-items: baseline; padding-block: .85rem; border-bottom: 1px solid var(--line); }
+.index-num { font: 500 .8125rem/1 var(--tight); letter-spacing: -.03em; color: var(--ink-50); font-variant-numeric: tabular-nums; }
+.index-word { font: 500 clamp(1.5rem, 2.4cqw, 2.375rem)/.95 var(--display); letter-spacing: -.05em; text-transform: uppercase; }
 
 /* ---------- portfolio ---------- */
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
@@ -343,8 +348,8 @@ html { scroll-padding-top: 1.75rem; }
 .shots--single img { aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }
 .shots img { width: 100%; height: auto; display: block; border-radius: var(--r-lg); background: var(--surface); }
 
-.compare { position: relative; border-radius: var(--r-lg); overflow: hidden; aspect-ratio: 16 / 10; max-width: 100%; background: var(--surface); }
-.compare > img, .compare-before img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.compare { position: relative; border-radius: var(--r-lg); overflow: hidden; aspect-ratio: 2000 / 1132; max-width: 100%; background: var(--surface); }
+.compare > img, .compare-before img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
 .compare-before { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--pos)) 0 0); }
 .compare-before::after { content: ""; position: absolute; top: 0; bottom: 0; left: var(--pos); width: 2px; margin-left: -1px; background: var(--surface); }
 .compare-handle {
@@ -739,7 +744,6 @@ html.anim .scrub-w.on { color: var(--ink); }
         <div class="copy in d3">
           <span class="eyebrow">Веб-дизайнерка</span>
           <p class="lead">Вас оцінюють за&nbsp;перші <b>3&nbsp;секунди.</b> Я&nbsp;роблю так, щоб вони працювали на&nbsp;вас.</p>
-          <p class="sub">Дизайн у&nbsp;Figma і&nbsp;розробка у&nbsp;Webflow, Readymag або Claude&nbsp;Code.</p>
           <a class="btn" href="https://kateriis.github.io/brief/" target="_blank" rel="noopener">
             <span class="label">Заповнити бриф</span>
             <span class="arrow" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 9h12M10 4l5 5-5 5"/></svg></span>
@@ -748,11 +752,12 @@ html.anim .scrub-w.on { color: var(--ink); }
 
         <div class="spacer" aria-hidden="true"></div>
 
-        <ul class="facts in d4">
-          <li class="fact"><strong>100%</strong><span>авторський дизайн без шаблонів</span></li>
-          <li class="fact"><strong>Figma → сайт</strong><span>Webflow, Readymag, Claude Code</span></li>
-          <li class="fact"><strong>Telegram</strong><span>заявки з сайту приходять одразу вам</span></li>
-        </ul>
+        <ol class="facts index in d4" aria-label="Напрями">
+          <li><span class="index-num">(01)</span><span class="index-word">Vibe code</span></li>
+          <li><span class="index-num">(02)</span><span class="index-word">Landing</span></li>
+          <li><span class="index-num">(03)</span><span class="index-word">E-com</span></li>
+          <li><span class="index-num">(04)</span><span class="index-word">Corporate</span></li>
+        </ol>
       </div>
     </div>
   </section>
@@ -765,10 +770,30 @@ html.anim .scrub-w.on { color: var(--ink); }
       </div>
     </header>
 
-    <!-- 01 Speakeasy: before / after -->
+    <!-- RIX School -->
     <article class="case">
       <div class="case-top">
         <span class="case-num">01</span>
+        <h3 class="case-name">RIX School</h3>
+        <p class="case-meta eyebrow">Онлайн-школа мов <i></i> Webflow <i></i> Дизайн і розробка</p>
+      </div>
+      <div class="shots shots--single">
+        <img src="assets/cases/rix-desktop.jpg" alt="Перший екран сайту RIX School" width="2000" height="1265" loading="lazy" style="aspect-ratio:auto">
+      </div>
+      <div class="case-info">
+        <p class="case-text">Сайт онлайн-школи англійської й&nbsp;німецької, яка вчить говорити мовою в&nbsp;реальних ситуаціях. Структуру я&nbsp;побудувала навколо цілей учня: робота, переїзд, навчання й&nbsp;подорожі. Головна дія на&nbsp;сайті: безкоштовне пробне заняття.</p>
+        <span></span>
+        <a class="btn case-action" href="https://rix-school.webflow.io/" target="_blank" rel="noopener">
+          <span class="label">Перейти на сайт</span>
+          <span class="arrow arrow--diag" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 13 13 5M6.5 5H13v6.5"/></svg></span>
+        </a>
+      </div>
+    </article>
+
+    <!-- 01 Speakeasy: before / after -->
+    <article class="case">
+      <div class="case-top">
+        <span class="case-num">02</span>
         <h3 class="case-name">Speakeasy</h3>
         <p class="case-meta eyebrow">Онлайн-школа іноземних мов <i></i> Readymag <i></i> Редизайн</p>
       </div>
@@ -776,7 +801,7 @@ html.anim .scrub-w.on { color: var(--ink); }
       <div class="compare" style="--pos: 50%">
         <img src="assets/cases/speakeasy-new-desktop.jpg" alt="Новий перший екран сайту Speakeasy" width="2000" height="1250" loading="lazy">
         <div class="compare-before">
-          <img src="assets/cases/speakeasy-old-desktop.jpg" alt="Перша версія сайту Speakeasy" width="2000" height="1250" loading="lazy">
+          <img src="assets/cases/speakeasy-old-desktop.jpg" alt="Перша версія сайту Speakeasy" width="2000" height="1132" loading="lazy">
         </div>
         <span class="compare-tag eyebrow is-before">Було</span>
         <span class="compare-tag eyebrow is-after">Стало</span>
@@ -800,9 +825,9 @@ html.anim .scrub-w.on { color: var(--ink); }
     <!-- 02 DE.SI Studio -->
     <article class="case">
       <div class="case-top">
-        <span class="case-num">02</span>
+        <span class="case-num">03</span>
         <h3 class="case-name">DE.SI Studio</h3>
-        <p class="case-meta eyebrow">Студія дизайну інтер’єрів <i></i> Readymag</p>
+        <p class="case-meta eyebrow">Студія дизайну інтер’єрів <i></i> Readymag <i></i> Дизайн і розробка</p>
       </div>
       <div class="shots shots--single">
         <img class="shot-desktop" src="assets/cases/desi-desktop.jpg" alt="Перший екран сайту DE.SI Studio на комп’ютері" width="2000" height="1250" loading="lazy">
@@ -823,9 +848,9 @@ html.anim .scrub-w.on { color: var(--ink); }
     <!-- 03 AK School -->
     <article class="case">
       <div class="case-top">
-        <span class="case-num">03</span>
+        <span class="case-num">04</span>
         <h3 class="case-name">AK School</h3>
-        <p class="case-meta eyebrow">Школа англійської мови <i></i> Readymag <i></i> Дизайн і тексти</p>
+        <p class="case-meta eyebrow">Школа англійської мови <i></i> Readymag <i></i> Дизайн, розробка й тексти</p>
       </div>
       <div class="shots shots--single">
         <img class="shot-desktop" src="assets/cases/ak-desktop.jpg" alt="Перший екран сайту AK School на комп’ютері" width="2000" height="1250" loading="lazy">
@@ -868,7 +893,7 @@ html.anim .scrub-w.on { color: var(--ink); }
             <li>Структура і прототип, тексти за&nbsp;домовленістю</li>
             <li>Мудборд, палітра й&nbsp;шрифти</li>
             <li>Дизайн у&nbsp;Figma для комп’ютера, планшета й&nbsp;телефона</li>
-            <li>Розробка у&nbsp;Webflow, Readymag або Claude&nbsp;Code</li>
+            <li>Розробка й&nbsp;запуск сайту</li>
             <li>Домен, оплата через WayForPay, базове SEO й&nbsp;заявки в&nbsp;Telegram</li>
             <li>Інструкція, як оновлювати сайт</li>
           </ul>
@@ -889,7 +914,7 @@ html.anim .scrub-w.on { color: var(--ink); }
             <li>Структура і прототип, тексти за&nbsp;домовленістю</li>
             <li>Мудборд, палітра й&nbsp;шрифти</li>
             <li>Дизайн усіх сторінок і&nbsp;поп-апів для комп’ютера, планшета й&nbsp;телефона</li>
-            <li>Розробка у&nbsp;Webflow, Readymag або Claude&nbsp;Code</li>
+            <li>Розробка й&nbsp;запуск сайту</li>
             <li>Домен, оплата через WayForPay, базове SEO й&nbsp;заявки в&nbsp;Telegram</li>
             <li>Інструкція, як оновлювати сайт</li>
           </ul>
@@ -899,6 +924,26 @@ html.anim .scrub-w.on { color: var(--ink); }
       <details class="svc">
         <summary>
           <span class="svc-num">03</span>
+          <span class="svc-name">Інтернет-магазин</span>
+          <span class="svc-price">від $800</span>
+          <span class="svc-toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="svc-body">
+          <p>Сайт для продажу товарів: каталог, картки товарів, кошик і&nbsp;оплата онлайн.</p>
+          <ul>
+            <li>Аналіз ніші, аудиторії й&nbsp;конкурентів</li>
+            <li>Структура каталогу й&nbsp;картки товару</li>
+            <li>Дизайн у&nbsp;Figma для комп’ютера, планшета й&nbsp;телефона</li>
+            <li>Кошик, оформлення замовлення й&nbsp;оплата через WayForPay</li>
+            <li>Домен, базове SEO й&nbsp;заявки в&nbsp;Telegram</li>
+            <li>Інструкція, як додавати товари й&nbsp;змінювати ціни</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="svc">
+        <summary>
+          <span class="svc-num">04</span>
           <span class="svc-name">Редизайн</span>
           <span class="svc-price">від $250</span>
           <span class="svc-toggle" aria-hidden="true"></span>
@@ -910,11 +955,32 @@ html.anim .scrub-w.on { color: var(--ink); }
             <li>Аналіз конкурентів</li>
             <li>Новий дизайн ключових сторінок</li>
             <li>Оновлення текстів за&nbsp;домовленістю</li>
-            <li>Розробка у&nbsp;Webflow, Readymag або Claude&nbsp;Code</li>
+            <li>Розробка й&nbsp;запуск сайту</li>
             <li>Інструкція, як оновлювати сайт</li>
           </ul>
         </div>
       </details>
+
+      <details class="svc">
+        <summary>
+          <span class="svc-num">05</span>
+          <span class="svc-name">Дизайн макету в&nbsp;Figma</span>
+          <span class="svc-price">від $200</span>
+          <span class="svc-toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="svc-body">
+          <p>Лише дизайн: продуманий макет, який можна передати будь-якому розробнику.</p>
+          <ul>
+            <li>Аналіз ніші, аудиторії й&nbsp;конкурентів</li>
+            <li>Структура і прототип, тексти за&nbsp;домовленістю</li>
+            <li>Мудборд, палітра й&nbsp;шрифти</li>
+            <li>3&nbsp;варіанти першого екрана на&nbsp;вибір</li>
+            <li>Дизайн для комп’ютера, планшета й&nbsp;телефона</li>
+            <li>Макет, готовий до&nbsp;розробки: стилі, компоненти, графіка</li>
+          </ul>
+        </div>
+      </details>
+
     </div>
 
     <div class="svc-foot">
@@ -932,7 +998,6 @@ html.anim .scrub-w.on { color: var(--ink); }
         <span class="eyebrow">Як я працюю</span>
         <h2 id="processTitle" class="split">Етапи роботи</h2>
       </div>
-      <p class="process-term"><strong>3–4 тижні</strong><span>зазвичай займає лендинг від брифу до&nbsp;запуску</span></p>
     </header>
 
     <p class="st-hint"><span class="st-plus st-plus--mini" aria-hidden="true"></span>Натисніть на картку, щоб дізнатися більше</p>
@@ -981,7 +1046,7 @@ html.anim .scrub-w.on { color: var(--ink); }
         <button class="st-card" type="button" aria-expanded="false" aria-controls="st06">
           <span class="st-num">(06)</span>
           <span class="st-title">Запуск</span>
-          <span class="st-text" id="st06">Збираю сайт у&nbsp;Webflow, Readymag або Claude&nbsp;Code, додаю анімацію, домен, оплату через WayForPay і&nbsp;базове SEO. Тестую й&nbsp;передаю з&nbsp;інструкцією.</span>
+          <span class="st-text" id="st06">Збираю сайт, додаю анімацію, домен, оплату через WayForPay і&nbsp;базове SEO. Тестую й&nbsp;передаю з&nbsp;інструкцією.</span>
           <span class="st-plus" aria-hidden="true"></span>
         </button>
       </li>
@@ -1014,7 +1079,7 @@ html.anim .scrub-w.on { color: var(--ink); }
         <div class="skill-group">
           <span class="eyebrow">Навички</span>
           <ul>
-            <li>Веб-дизайн</li><li>UX-структура</li><li>Копірайтинг</li><li>Адаптив</li><li>Анімація</li><li>Базове SEO</li>
+            <li>Веб-дизайн</li><li>UX-структура</li><li>Копірайтинг</li><li>Адаптив</li><li>Анімація</li><li>Базове SEO</li><li>Вайб-кодинг</li>
           </ul>
         </div>
         <div class="skill-group">
@@ -1065,15 +1130,11 @@ html.anim .scrub-w.on { color: var(--ink); }
         </details>
         <details class="faq-item" name="faq">
           <summary><span class="faq-q">Що не входить у вартість?</span><span class="svc-toggle faq-toggle" aria-hidden="true"></span></summary>
-          <p class="faq-a">Окремо оплачуються домен, тариф на&nbsp;платформі (Readymag або Webflow) і&nbsp;платні матеріали, наприклад фото зі&nbsp;стоків, якщо вони потрібні.</p>
+          <p class="faq-a">Окремо оплачуються домен, тариф платформи, на&nbsp;якій працює сайт, і&nbsp;платні матеріали, наприклад фото зі&nbsp;стоків, якщо вони потрібні.</p>
         </details>
         <details class="faq-item" name="faq">
           <summary><span class="faq-q">Чи підтримуєте сайт після запуску?</span><span class="svc-toggle faq-toggle" aria-hidden="true"></span></summary>
           <p class="faq-a">Так. Протягом місяця після запуску я&nbsp;на&nbsp;зв’язку: відповідаю на&nbsp;питання й&nbsp;допомагаю, якщо щось працює не&nbsp;так.</p>
-        </details>
-        <details class="faq-item" name="faq">
-          <summary><span class="faq-q">Ви працюєте лише з однією платформою?</span><span class="svc-toggle faq-toggle" aria-hidden="true"></span></summary>
-          <p class="faq-a">Ні. Я&nbsp;роблю сайти в&nbsp;Readymag, Webflow і&nbsp;Claude Code. Яку обрати, підкажу на&nbsp;дзвінку: це залежить від задачі, бюджету й&nbsp;того, як ви плануєте оновлювати сайт.</p>
         </details>
     </div>
   </section>
@@ -1158,8 +1219,8 @@ document.querySelectorAll('.faq-item').forEach(item => {
 <script>
 // Language switch (UA / EN) without reloading: swaps text nodes, alt and aria-label by dictionary.
 (() => {
-  const EN = {"Катерина Качур, на початок": "Kateryna Kachur, back to top", "Дизайн і розробка сайтів": "Website design & development", "Розділи": "Sections", "Портфоліо": "Portfolio", "Послуги": "Services", "Про мене": "About", "Контакти": "Contact", "Зв’язатися": "Get in touch", "Меню": "Menu", "Етапи": "Process", "Питання": "FAQ", "Заповнити бриф": "Fill in the brief", "Катерина Качур (Kateryna Kachur) — веб-дизайнерка": "Kateryna Kachur — web designer", "Катерина Качур — веб-дизайнерка, дизайн і розробка сайтів": "Kateryna Kachur — web designer, website design and development", "Катерина Качур лежить на бруківці й дивиться в камеру": "Kateryna Kachur lying on cobblestones and looking at the camera", "Катерина Качур": "Kateryna Kachur", "Веб-дизайнерка": "Web designer", "Вас оцінюють за перші": "People judge you in the first", "3 секунди.": "3 seconds.", "Я роблю так, щоб вони працювали на вас.": "I make them work for you.", "Дизайн у Figma і розробка у Webflow, Readymag або Claude Code.": "Design in Figma, development in Webflow, Readymag or Claude Code.", "авторський дизайн без шаблонів": "original design, no templates", "Figma → сайт": "Figma → website", "заявки з сайту приходять одразу вам": "enquiries from the site come straight to you", "Вибрані проєкти": "Selected work", "Онлайн-школа іноземних мов": "Online language school", "Редизайн": "Redesign", "Новий перший екран сайту Speakeasy": "The new first screen of the Speakeasy website", "Перша версія сайту Speakeasy": "The first version of the Speakeasy website", "Було": "Before", "Стало": "After", "Порівняти першу версію і редизайн": "Compare the first version and the redesign", "Спершу я зробила для школи перший сайт, а згодом клієнт повернувся по редизайн. Прибрала зайвий декор, додала живі фото учнів і залишила одну головну дію: записатися на пробне заняття.": "I built the school’s first website, and later the client came back for a redesign. I removed the extra decoration, added real photos of the students and kept one main action: booking a trial lesson.", "версії сайту для одного клієнта": "versions of the website for one client", "Перейти на сайт": "Visit website", "Студія дизайну інтер’єрів": "Interior design studio", "Перший екран сайту DE.SI Studio на комп’ютері": "The first screen of the DE.SI Studio website on desktop", "Перший екран сайту DE.SI Studio на телефоні": "The first screen of the DE.SI Studio website on mobile", "Сайт двох дизайнерок, які працюють віддалено по всій Україні. Спокійна мінімалістична подача, щоб головними були інтер’єри.": "A website for two designers who work remotely across Ukraine. A calm, minimal presentation that lets the interiors take centre stage.", "«Ми швидко знайшли спільну мову і практично відразу затвердили сайт»": "“We quickly found common ground and approved the website almost straight away”", "Реалізований проєкт": "Completed project", "Школа англійської мови": "English language school", "Дизайн і тексти": "Design & copy", "Перший екран сайту AK School на комп’ютері": "The first screen of the AK School website on desktop", "Перший екран сайту AK School на телефоні": "The first screen of the AK School website on mobile", "«Цей сайт вийшов в 1000 разів краще, ніж я представляла»": "“This website turned out a thousand times better than I imagined”", "Вартість": "Pricing", "Послуги і ціни": "Services & prices", "Беру проєкт цілком: від аналізу ніші до запуску сайту.": "I take on the whole project, from niche research to launch.", "Лендинг": "Landing page", "від $300": "from $300", "від $600": "from $600", "від $250": "from $250", "Одна сторінка під одну задачу: продати курс, послугу чи запуск.": "One page for one goal: selling a course, a service or a launch.", "Аналіз ніші, аудиторії й конкурентів": "Research into your niche, audience and competitors", "Структура і прототип, тексти за домовленістю": "Structure and wireframe, copywriting if agreed", "Мудборд, палітра й шрифти": "Moodboard, colour palette and fonts", "Дизайн у Figma для комп’ютера, планшета й телефона": "Design in Figma for desktop, tablet and mobile", "Розробка у Webflow, Readymag або Claude Code": "Development in Webflow, Readymag or Claude Code", "Домен, оплата через WayForPay, базове SEO й заявки в Telegram": "Domain, WayForPay payments, basic SEO and enquiries to Telegram", "Інструкція, як оновлювати сайт": "A guide to updating your website", "Багатосторінковий сайт": "Multi-page website", "Сайт компанії, школи чи студії: послуги, команда, відгуки й окремі сторінки під кожен напрямок.": "A website for a company, school or studio: services, team, reviews and a separate page for each line of work.", "Дизайн усіх сторінок і поп-апів для комп’ютера, планшета й телефона": "Design of every page and pop-up for desktop, tablet and mobile", "Оновлення сайту, який уже є: сучасний вигляд, зрозуміла структура й одна головна дія. Як у кейсі Speakeasy.": "A refresh of the website you already have: a modern look, a clear structure and one main action. Like the Speakeasy case.", "Розбір нинішнього сайту: що заважає заявкам": "An audit of your current site: what holds back enquiries", "Аналіз конкурентів": "Competitor research", "Новий дизайн ключових сторінок": "New design for the key pages", "Оновлення текстів за домовленістю": "Copy updates if agreed", "Точну вартість назву після брифу: вона залежить від кількості блоків, анімацій і текстів.": "I’ll give you the exact price after the brief: it depends on the number of sections, animations and copy.", "Як я працюю": "How I work", "Етапи роботи": "Process", "3–4 тижні": "3–4 weeks", "зазвичай займає лендинг від брифу до запуску": "is how long a landing page usually takes, from brief to launch", "Натисніть на картку, щоб дізнатися більше": "Tap a card to learn more", "Бриф": "Brief", "Заповнюєте бриф або созвонюємося: цілі, обсяг роботи, стиль, терміни й бюджет. Після цього надсилаю комерційну пропозицію.": "You fill in the brief or we have a call: goals, scope, style, timeline and budget. Then I send you a proposal.", "Аналіз": "Research", "Вивчаю нішу, вашу аудиторію й конкурентів, щоб зрозуміти, на чому зробити акцент і чим вирізнитися.": "I study your niche, audience and competitors to see what to emphasise and how to stand out.", "Прототип": "Wireframe", "Складаю структуру сайту, за домовленістю пишу тексти й збираю вайрфрейм: що й де стоїть на кожній сторінці.": "I plan the site structure, write the copy if agreed and build a wireframe: what goes where on every page.", "Мудборд": "Moodboard", "Підбираю референси, палітру й шрифтову пару, щоб ми погодили настрій сайту ще до дизайну.": "I gather references, a colour palette and a font pairing so we agree on the mood before the design starts.", "Дизайн": "Design", "Показую 3 варіанти першого екрана. Після вибору малюю всю сторінку для комп’ютера, планшета й телефона.": "I show you 3 options for the first screen. Once you pick one, I design the whole page for desktop, tablet and mobile.", "Запуск": "Launch", "Збираю сайт у Webflow, Readymag або Claude Code, додаю анімацію, домен, оплату через WayForPay і базове SEO. Тестую й передаю з інструкцією.": "I build the site in Webflow, Readymag or Claude Code and add animation, the domain, WayForPay payments and basic SEO. I test everything and hand it over with a guide.", "Катерина Качур за робочим столом": "Kateryna Kachur at her desk", "Гарний сайт важливий. Але головне, щоб він приводив вам клієнтів.": "A good-looking website matters. But what matters most is that it brings you clients.", "Мене звати Катерина. Я у дизайні з 2023 року: прийшла у професію після курсу веб-дизайну й відтоді роблю сайти для шкіл, студій та експертів з України та Європи.": "I’m Kateryna. I’ve been in design since 2023: I came into the field after a web design course and have been building websites for schools, studios and experts from Ukraine and Europe ever since.", "Для мене сайт — це інструмент. Тому я спершу розбираюся в задачі вашого бізнесу й аудиторії, а вже потім підбираю стиль.": "To me, a website is a tool. So I start by understanding your business and your audience, and only then choose the style.", "рік, з якого я у дизайні": "the year I started in design", "клієнти з України та Європи": "clients from Ukraine and Europe", "Навички": "Skills", "Веб-дизайн": "Web design", "UX-структура": "UX structure", "Копірайтинг": "Copywriting", "Адаптив": "Responsive design", "Анімація": "Animation", "Базове SEO": "Basic SEO", "Інструменти": "Tools", "Часті питання": "Questions", "Не знайшли відповіді?": "Didn’t find your answer?", "Напишіть мені в Telegram, і я відповім особисто.": "Message me on Telegram and I’ll reply personally.", "Написати в Telegram": "Message on Telegram", "З чого почати?": "Where do we start?", "Заповніть бриф: це займе близько 15 хвилин. Я прочитаю його за 1–2 робочих дні, напишу вам і запропоную короткий дзвінок. Після дзвінка надішлю пропозицію з етапами, термінами й вартістю.": "Fill in the brief: it takes about 15 minutes. I’ll read it within 1–2 working days, get back to you and suggest a short call. After the call I’ll send a proposal with the stages, timeline and price. The brief is in Ukrainian, so if that’s inconvenient, just message me on Telegram.", "Скільки триває робота?": "How long does it take?", "Лендинг зазвичай займає 3–4 тижні, багатосторінковий сайт довше: залежно від кількості сторінок. Точні терміни називаю в пропозиції й рахую в робочих днях. Якщо матеріали чи відповіді затримуються, терміни зсуваються на стільки ж.": "A landing page usually takes 3–4 weeks; a multi-page website takes longer, depending on the number of pages. I give exact dates in the proposal and count them in working days. If materials or feedback are delayed, the timeline shifts by the same amount.", "Що, якщо мені не сподобається дизайн?": "What if I don’t like the design?", "Ще до дизайну ми погоджуємо мудборд: референси, палітру й шрифти. Потім я показую 3 варіанти першого екрана, ви обираєте один, і лише після цього я малюю всю сторінку.": "Before the design starts, we agree on a moodboard: references, palette and fonts. Then I show you 3 options for the first screen, you choose one, and only then do I design the whole page.", "У мене немає текстів і фото. Як бути?": "I don’t have copy or photos. What now?", "Структуру сайту я продумую в будь-якому разі, а тексти можу написати за домовленістю. Фото й відео надаєте ви, а за потреби я допоможу підібрати матеріали зі стоків або згенерую фото за допомогою нейромережі.": "I plan the site structure either way, and I can write the copy if we agree on it. You provide the photos and video, and if needed I’ll help you pick stock images or generate photos with AI.", "Чи зможу я сам вносити зміни на сайт?": "Can I update the website myself?", "Так. Після запуску я передаю інструкцію, як оновлювати тексти, фото й ціни.": "Yes. After launch I give you a guide on how to update the text, photos and prices.", "Що не входить у вартість?": "What isn’t included in the price?", "Окремо оплачуються домен, тариф на платформі (Readymag або Webflow) і платні матеріали, наприклад фото зі стоків, якщо вони потрібні.": "The domain, the platform plan (Readymag or Webflow) and paid materials, such as stock photos if you need them, are paid for separately.", "Чи підтримуєте сайт після запуску?": "Do you support the website after launch?", "Так. Протягом місяця після запуску я на зв’язку: відповідаю на питання й допомагаю, якщо щось працює не так.": "Yes. For a month after launch I stay in touch: I answer questions and help if something isn’t working right.", "Ви працюєте лише з однією платформою?": "Do you work with only one platform?", "Ні. Я роблю сайти в Readymag, Webflow і Claude Code. Яку обрати, підкажу на дзвінку: це залежить від задачі, бюджету й того, як ви плануєте оновлювати сайт.": "No. I build websites in Readymag, Webflow and Claude Code. I’ll recommend one on our call: it depends on your goals, budget and how you plan to update the site.", "Тепер ваш хід": "Your move now", "Свій я вже зробила: показала роботи, ціни й етапи. Розкажіть про свій проєкт, і почнемо.": "I’ve made mine: shown you my work, prices and process. Tell me about your project, and let’s get started.", "© 2026 Катерина Качур": "© 2026 Kateryna Kachur", "Політика конфіденційності": "Privacy policy", "Нагору ↑": "Back to top ↑", "Відкрити меню": "Open menu", "Закрити меню": "Close menu", "Дивитися кейс": "View case", "Сайт школи з двома напрямками: для студентів і для викладачів. Команда, відгуки, безкоштовні ресурси й запис на перше заняття. З текстами теж допомагала я.": "A website for a school with two tracks: for students and for teachers. The team, reviews, free resources and sign-up for a first lesson. I helped with the copy too."};
-  const META = {"uk": {"title": "Катерина Качур — веб-дизайнерка | Сайти у Webflow та Readymag", "desc": "Катерина Качур — веб-дизайнерка. Дизайн у Figma і розробка сайтів у Webflow, Readymag або Claude Code: лендинги, багатосторінкові сайти й редизайн."}, "en": {"title": "Kateryna Kachur — Web Designer | Webflow & Readymag Websites", "desc": "Kateryna Kachur is a web designer from Ukraine. Figma design and development in Webflow, Readymag or Claude Code: landing pages, multi-page websites and redesigns."}};
+  const EN = {"Катерина Качур, на початок": "Kateryna Kachur, back to top", "Дизайн і розробка сайтів": "Website design & development", "Розділи": "Sections", "Портфоліо": "Portfolio", "Послуги": "Services", "Про мене": "About", "Контакти": "Contact", "Зв’язатися": "Get in touch", "Меню": "Menu", "Етапи": "Process", "Питання": "FAQ", "Заповнити бриф": "Fill in the brief", "Катерина Качур (Kateryna Kachur) — веб-дизайнерка": "Kateryna Kachur — web designer", "Катерина Качур — веб-дизайнерка, дизайн і розробка сайтів": "Kateryna Kachur — web designer, website design and development", "Катерина Качур лежить на бруківці й дивиться в камеру": "Kateryna Kachur lying on cobblestones and looking at the camera", "Катерина Качур": "Kateryna Kachur", "Веб-дизайнерка": "Web designer", "Вас оцінюють за перші": "People judge you in the first", "3 секунди.": "3 seconds.", "Я роблю так, щоб вони працювали на вас.": "I make them work for you.", "Дизайн у Figma і розробка у Webflow, Readymag або Claude Code.": "Design in Figma, development in Webflow, Readymag or Claude Code.", "авторський дизайн без шаблонів": "original design, no templates", "Figma → сайт": "Figma → website", "заявки з сайту приходять одразу вам": "enquiries from the site come straight to you", "Вибрані проєкти": "Selected work", "Онлайн-школа іноземних мов": "Online language school", "Редизайн": "Redesign", "Новий перший екран сайту Speakeasy": "The new first screen of the Speakeasy website", "Перша версія сайту Speakeasy": "The first version of the Speakeasy website", "Було": "Before", "Стало": "After", "Порівняти першу версію і редизайн": "Compare the first version and the redesign", "Спершу я зробила для школи перший сайт, а згодом клієнт повернувся по редизайн. Прибрала зайвий декор, додала живі фото учнів і залишила одну головну дію: записатися на пробне заняття.": "I built the school’s first website, and later the client came back for a redesign. I removed the extra decoration, added real photos of the students and kept one main action: booking a trial lesson.", "версії сайту для одного клієнта": "versions of the website for one client", "Перейти на сайт": "Visit website", "Студія дизайну інтер’єрів": "Interior design studio", "Перший екран сайту DE.SI Studio на комп’ютері": "The first screen of the DE.SI Studio website on desktop", "Перший екран сайту DE.SI Studio на телефоні": "The first screen of the DE.SI Studio website on mobile", "Сайт двох дизайнерок, які працюють віддалено по всій Україні. Спокійна мінімалістична подача, щоб головними були інтер’єри.": "A website for two designers who work remotely across Ukraine. A calm, minimal presentation that lets the interiors take centre stage.", "«Ми швидко знайшли спільну мову і практично відразу затвердили сайт»": "“We quickly found common ground and approved the website almost straight away”", "Реалізований проєкт": "Completed project", "Школа англійської мови": "English language school", "Дизайн і тексти": "Design & copy", "Перший екран сайту AK School на комп’ютері": "The first screen of the AK School website on desktop", "Перший екран сайту AK School на телефоні": "The first screen of the AK School website on mobile", "«Цей сайт вийшов в 1000 разів краще, ніж я представляла»": "“This website turned out a thousand times better than I imagined”", "Вартість": "Pricing", "Послуги і ціни": "Services & prices", "Беру проєкт цілком: від аналізу ніші до запуску сайту.": "I take on the whole project, from niche research to launch.", "Лендинг": "Landing page", "від $300": "from $300", "від $600": "from $600", "від $250": "from $250", "Одна сторінка під одну задачу: продати курс, послугу чи запуск.": "One page for one goal: selling a course, a service or a launch.", "Аналіз ніші, аудиторії й конкурентів": "Research into your niche, audience and competitors", "Структура і прототип, тексти за домовленістю": "Structure and wireframe, copywriting if agreed", "Мудборд, палітра й шрифти": "Moodboard, colour palette and fonts", "Дизайн у Figma для комп’ютера, планшета й телефона": "Design in Figma for desktop, tablet and mobile", "Розробка у Webflow, Readymag або Claude Code": "Development in Webflow, Readymag or Claude Code", "Домен, оплата через WayForPay, базове SEO й заявки в Telegram": "Domain, WayForPay payments, basic SEO and enquiries to Telegram", "Інструкція, як оновлювати сайт": "A guide to updating your website", "Багатосторінковий сайт": "Multi-page website", "Сайт компанії, школи чи студії: послуги, команда, відгуки й окремі сторінки під кожен напрямок.": "A website for a company, school or studio: services, team, reviews and a separate page for each line of work.", "Дизайн усіх сторінок і поп-апів для комп’ютера, планшета й телефона": "Design of every page and pop-up for desktop, tablet and mobile", "Оновлення сайту, який уже є: сучасний вигляд, зрозуміла структура й одна головна дія. Як у кейсі Speakeasy.": "A refresh of the website you already have: a modern look, a clear structure and one main action. Like the Speakeasy case.", "Розбір нинішнього сайту: що заважає заявкам": "An audit of your current site: what holds back enquiries", "Аналіз конкурентів": "Competitor research", "Новий дизайн ключових сторінок": "New design for the key pages", "Оновлення текстів за домовленістю": "Copy updates if agreed", "Точну вартість назву після брифу: вона залежить від кількості блоків, анімацій і текстів.": "I’ll give you the exact price after the brief: it depends on the number of sections, animations and copy.", "Як я працюю": "How I work", "Етапи роботи": "Process", "3–4 тижні": "3–4 weeks", "зазвичай займає лендинг від брифу до запуску": "is how long a landing page usually takes, from brief to launch", "Натисніть на картку, щоб дізнатися більше": "Tap a card to learn more", "Бриф": "Brief", "Заповнюєте бриф або созвонюємося: цілі, обсяг роботи, стиль, терміни й бюджет. Після цього надсилаю комерційну пропозицію.": "You fill in the brief or we have a call: goals, scope, style, timeline and budget. Then I send you a proposal.", "Аналіз": "Research", "Вивчаю нішу, вашу аудиторію й конкурентів, щоб зрозуміти, на чому зробити акцент і чим вирізнитися.": "I study your niche, audience and competitors to see what to emphasise and how to stand out.", "Прототип": "Wireframe", "Складаю структуру сайту, за домовленістю пишу тексти й збираю вайрфрейм: що й де стоїть на кожній сторінці.": "I plan the site structure, write the copy if agreed and build a wireframe: what goes where on every page.", "Мудборд": "Moodboard", "Підбираю референси, палітру й шрифтову пару, щоб ми погодили настрій сайту ще до дизайну.": "I gather references, a colour palette and a font pairing so we agree on the mood before the design starts.", "Дизайн": "Design", "Показую 3 варіанти першого екрана. Після вибору малюю всю сторінку для комп’ютера, планшета й телефона.": "I show you 3 options for the first screen. Once you pick one, I design the whole page for desktop, tablet and mobile.", "Запуск": "Launch", "Збираю сайт у Webflow, Readymag або Claude Code, додаю анімацію, домен, оплату через WayForPay і базове SEO. Тестую й передаю з інструкцією.": "I build the site in Webflow, Readymag or Claude Code and add animation, the domain, WayForPay payments and basic SEO. I test everything and hand it over with a guide.", "Катерина Качур за робочим столом": "Kateryna Kachur at her desk", "Гарний сайт важливий. Але головне, щоб він приводив вам клієнтів.": "A good-looking website matters. But what matters most is that it brings you clients.", "Мене звати Катерина. Я у дизайні з 2023 року: прийшла у професію після курсу веб-дизайну й відтоді роблю сайти для шкіл, студій та експертів з України та Європи.": "I’m Kateryna. I’ve been in design since 2023: I came into the field after a web design course and have been building websites for schools, studios and experts from Ukraine and Europe ever since.", "Для мене сайт — це інструмент. Тому я спершу розбираюся в задачі вашого бізнесу й аудиторії, а вже потім підбираю стиль.": "To me, a website is a tool. So I start by understanding your business and your audience, and only then choose the style.", "рік, з якого я у дизайні": "the year I started in design", "клієнти з України та Європи": "clients from Ukraine and Europe", "Навички": "Skills", "Веб-дизайн": "Web design", "UX-структура": "UX structure", "Копірайтинг": "Copywriting", "Адаптив": "Responsive design", "Анімація": "Animation", "Базове SEO": "Basic SEO", "Інструменти": "Tools", "Часті питання": "Questions", "Не знайшли відповіді?": "Didn’t find your answer?", "Напишіть мені в Telegram, і я відповім особисто.": "Message me on Telegram and I’ll reply personally.", "Написати в Telegram": "Message on Telegram", "З чого почати?": "Where do we start?", "Заповніть бриф: це займе близько 15 хвилин. Я прочитаю його за 1–2 робочих дні, напишу вам і запропоную короткий дзвінок. Після дзвінка надішлю пропозицію з етапами, термінами й вартістю.": "Fill in the brief: it takes about 15 minutes. I’ll read it within 1–2 working days, get back to you and suggest a short call. After the call I’ll send a proposal with the stages, timeline and price. The brief is in Ukrainian, so if that’s inconvenient, just message me on Telegram.", "Скільки триває робота?": "How long does it take?", "Лендинг зазвичай займає 3–4 тижні, багатосторінковий сайт довше: залежно від кількості сторінок. Точні терміни називаю в пропозиції й рахую в робочих днях. Якщо матеріали чи відповіді затримуються, терміни зсуваються на стільки ж.": "A landing page usually takes 3–4 weeks; a multi-page website takes longer, depending on the number of pages. I give exact dates in the proposal and count them in working days. If materials or feedback are delayed, the timeline shifts by the same amount.", "Що, якщо мені не сподобається дизайн?": "What if I don’t like the design?", "Ще до дизайну ми погоджуємо мудборд: референси, палітру й шрифти. Потім я показую 3 варіанти першого екрана, ви обираєте один, і лише після цього я малюю всю сторінку.": "Before the design starts, we agree on a moodboard: references, palette and fonts. Then I show you 3 options for the first screen, you choose one, and only then do I design the whole page.", "У мене немає текстів і фото. Як бути?": "I don’t have copy or photos. What now?", "Структуру сайту я продумую в будь-якому разі, а тексти можу написати за домовленістю. Фото й відео надаєте ви, а за потреби я допоможу підібрати матеріали зі стоків або згенерую фото за допомогою нейромережі.": "I plan the site structure either way, and I can write the copy if we agree on it. You provide the photos and video, and if needed I’ll help you pick stock images or generate photos with AI.", "Чи зможу я сам вносити зміни на сайт?": "Can I update the website myself?", "Так. Після запуску я передаю інструкцію, як оновлювати тексти, фото й ціни.": "Yes. After launch I give you a guide on how to update the text, photos and prices.", "Що не входить у вартість?": "What isn’t included in the price?", "Окремо оплачуються домен, тариф на платформі (Readymag або Webflow) і платні матеріали, наприклад фото зі стоків, якщо вони потрібні.": "The domain, the platform plan (Readymag or Webflow) and paid materials, such as stock photos if you need them, are paid for separately.", "Чи підтримуєте сайт після запуску?": "Do you support the website after launch?", "Так. Протягом місяця після запуску я на зв’язку: відповідаю на питання й допомагаю, якщо щось працює не так.": "Yes. For a month after launch I stay in touch: I answer questions and help if something isn’t working right.", "Ви працюєте лише з однією платформою?": "Do you work with only one platform?", "Ні. Я роблю сайти в Readymag, Webflow і Claude Code. Яку обрати, підкажу на дзвінку: це залежить від задачі, бюджету й того, як ви плануєте оновлювати сайт.": "No. I build websites in Readymag, Webflow and Claude Code. I’ll recommend one on our call: it depends on your goals, budget and how you plan to update the site.", "Тепер ваш хід": "Your move now", "Свій я вже зробила: показала роботи, ціни й етапи. Розкажіть про свій проєкт, і почнемо.": "I’ve made mine: shown you my work, prices and process. Tell me about your project, and let’s get started.", "© 2026 Катерина Качур": "© 2026 Kateryna Kachur", "Політика конфіденційності": "Privacy policy", "Нагору ↑": "Back to top ↑", "Відкрити меню": "Open menu", "Закрити меню": "Close menu", "Дивитися кейс": "View case", "Сайт школи з двома напрямками: для студентів і для викладачів. Команда, відгуки, безкоштовні ресурси й запис на перше заняття. З текстами теж допомагала я.": "A website for a school with two tracks: for students and for teachers. The team, reviews, free resources and sign-up for a first lesson. I helped with the copy too.", "Інтернет-магазин": "Online store", "від $800": "from $800", "від $200": "from $200", "від $150": "from $150", "Сайт для продажу товарів: каталог, картки товарів, кошик і оплата онлайн.": "A website for selling products: catalogue, product pages, cart and online payment.", "Структура каталогу й картки товару": "Catalogue structure and product pages", "Кошик, оформлення замовлення й оплата через WayForPay": "Cart, checkout and WayForPay payments", "Домен, базове SEO й заявки в Telegram": "Domain, basic SEO and enquiries to Telegram", "Інструкція, як додавати товари й змінювати ціни": "A guide to adding products and changing prices", "Дизайн макету в Figma": "Website design in Figma", "Лише дизайн: продуманий макет, який можна передати будь-якому розробнику.": "Design only: a well-thought-out layout you can hand over to any developer.", "3 варіанти першого екрана на вибір": "3 first-screen options to choose from", "Дизайн для комп’ютера, планшета й телефона": "Design for desktop, tablet and mobile", "Макет, готовий до розробки: стилі, компоненти, графіка": "A development-ready file: styles, components, graphics", "Верстка вашого макету": "Building your design", "Дизайн уже є? Зберу з нього робочий сайт, який виглядає точно як у макеті.": "Already have a design? I’ll turn it into a working website that looks exactly like the mockup.", "Адаптив під комп’ютер, планшет і телефон": "Responsive layout for desktop, tablet and mobile", "Анімації й ефекти при прокрутці": "Animations and scroll effects", "Розробка й запуск сайту": "Website development and launch", "Збираю сайт, додаю анімацію, домен, оплату через WayForPay і базове SEO. Тестую й передаю з інструкцією.": "I build the site and add animation, the domain, WayForPay payments and basic SEO. I test everything and hand it over with a guide.", "Окремо оплачуються домен, тариф платформи, на якій працює сайт, і платні матеріали, наприклад фото зі стоків, якщо вони потрібні.": "The domain, the plan for the platform the site runs on and paid materials, such as stock photos if you need them, are paid for separately.", "Вайб-кодинг": "Vibe coding", "Онлайн-школа мов": "Online language school", "Дизайн і розробка": "Design & development", "Перший екран сайту RIX School": "The first screen of the RIX School website", "Сайт онлайн-школи англійської й німецької, яка вчить говорити мовою в реальних ситуаціях. Структуру я побудувала навколо цілей учня: робота, переїзд, навчання й подорожі. Головна дія на сайті: безкоштовне пробне заняття.": "A website for an online English and German school that teaches people to speak the language in real situations. I built the structure around the student’s goals: work, moving abroad, studying and travel. The main action on the site is a free trial lesson.", "Дизайн, розробка й тексти": "Design, development & copy"};
+  const META = {"uk": {"title": "Катерина Качур — веб-дизайнерка | Розробка сайтів і лендингів", "desc": "Катерина Качур — веб-дизайнерка з України. Дизайн у Figma й розробка сайтів під ключ: лендинги, багатосторінкові сайти, інтернет-магазини й редизайн."}, "en": {"title": "Kateryna Kachur — Web Designer | Websites & Landing Pages", "desc": "Kateryna Kachur is a web designer from Ukraine. Figma design and turnkey website development: landing pages, multi-page websites, online stores and redesigns."}};
   const norm = t => t.replace(/\u00a0/g, ' ').replace(/\s+/g, ' ').trim();
   const root = document.documentElement;
   const isSplit = el => el.closest && el.closest('.split, .scrub-words');
